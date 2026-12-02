@@ -1,0 +1,1 @@
+document.addEventListener('click',event=>{let open=event.target.closest?.('[data-format-open]');if(open){let guide=document.getElementById(open.dataset.formatOpen);if(guide&&!guide.open)guide.showModal();return}let close=event.target.closest?.('[data-format-close]');if(close){let guide=close.closest('dialog');if(guide)guide.close()}});
